@@ -29,13 +29,13 @@
   <main id="inhalt" tabindex="-1">
 <div class="page"><div class="wide">
 <h1>Privacy Policy</h1>
-<p>It covers the Mac app Picretary, this website and emails you send me. Last updated: <time datetime="2026-12-28">December 28, 2026</time>. The app is still in development.</p>
+<p>It covers the Mac app Picretary, this website and emails you send me. Last updated: <time datetime="2026-12-29">December 29, 2026</time>. The app is still in development.</p>
 <section class="brief" aria-labelledby="short">
 <h2 id="short">In short</h2>
 <ul>
 <li>Your posts and photo copies are stored on your Mac. I have no server for the app and don’t receive this data.</li>
 <li>The app only asks Apple for place names if you turn this on. To do so, it sends the coordinates of the photo.</li>
-<li>Data goes to Anthropic (Claude) and to Buffer only when you use the feature and have agreed to it or turned it on beforehand.</li>
+<li>Data goes to Anthropic (Claude) only when you use the feature and have agreed to it or turned it on beforehand.</li>
 <li>There are no ads, no usage analytics and no Picretary account.</li>
 <li>This website is hosted by GitHub. GitHub logs your IP address when you visit.</li>
 </ul>
@@ -65,19 +65,23 @@
   <div><dt>Place names</dt><dd>Place names that were found, with coordinates rounded to about 100 meters. They stay in the app’s cache even if you delete the post. You can delete them in Settings under “Privacy”.</dd></div>
   <div><dt>Import folder</dt><dd>Only if you choose one: images from it are added to a post and moved to the subfolder “Imported”.</dd></div>
   <div><dt>Settings</dt><dd>For example writing style, posting days and chosen folders, plus title and date for reminders. You can turn off notifications in System Settings.</dd></div>
-  <div><dt>Credentials</dt><dd>Your API key for Claude and your Buffer sign-in are stored in the macOS keychain.</dd></div>
+  <div><dt>Credentials</dt><dd>Your API key for Claude is stored in the macOS keychain.</dd></div>
 </dl>
 
 <h3>Access to the Photos app</h3>
 <p>With your permission, Picretary reads albums and the photos you select, including title, description, keywords and location, so that you don’t have to enter them again. If an original is only in iCloud Photos, macOS may download it. The app deletes temporary copies after the import. It doesn’t change your originals.</p>
 <p>You can withdraw the permission in System Settings under “Privacy &amp; Security”, both under “Photos” and under “Automation”.</p>
 
+<h3 id="responsibility">Who is responsible for what</h3>
+<p>Picretary runs on your Mac. When the app sends data to Apple or Anthropic, it does so only at your request and from your Mac directly to the provider, and for Anthropic through your own account there. I don’t receive this data and can neither view nor delete it. I don’t determine what Apple or Anthropic do with the data afterwards. That is governed by their terms and, for Anthropic, by your agreement with them. In case I am nevertheless considered the controller for sending it, the following sections state the legal basis.</p>
+<p>Where the app reads information from your Mac and sends it for this, it does so only for the feature you turned on or requested (Section 25(2) no. 2 of the German TDDDG), otherwise with your consent (Section 25(1) TDDDG).</p>
+
 <h3 id="places">Place names from Apple</h3>
 <dl class="rows">
   <div><dt>What</dt><dd>The exact coordinates from the photo. As with any internet connection, the recipient also sees your IP address.</dd></div>
   <div><dt>When</dt><dd>Only if you have turned on the lookup. It then happens when you import or view a photo with coordinates and the place isn’t stored yet.</dd></div>
   <div><dt>Purpose</dt><dd>The post should show a place name instead of numbers.</dd></div>
-  <div><dt>Legal basis</dt><dd>Your consent by turning it on (Art. 6(1)(a) GDPR).</dd></div>
+  <div><dt>Legal basis</dt><dd>As far as I am the controller: your consent by turning it on (Art. 6(1)(a) GDPR).</dd></div>
   <div><dt>Recipient</dt><dd>Apple. See <a href="https://www.apple.com/legal/privacy/data/en/apple-maps/">Apple Maps &amp; Privacy</a>.</dd></div>
   <div><dt>Withdraw consent</dt><dd>In Settings, under “Privacy”, turn off “Get place names from Apple”. Place names that were already found stay on your Mac until you delete them there under “Saved Place Names”.</dd></div>
 </dl>
@@ -88,24 +92,12 @@
   <div><dt>What</dt><dd>The cropped, reduced-size photo without metadata, title and location from the post, your writing style, up to six of your other captions, a follow-up question from Claude and your answer to it. Also your API key to sign in and, for technical reasons, your IP address. Coordinates are not sent.</dd></div>
   <div><dt>When</dt><dd>When you ask for a suggestion. If the key and your consent are already in place, the app sends the data as soon as you open the suggestion window.</dd></div>
   <div><dt>Purpose</dt><dd>Claude should suggest a caption, hashtags and alt text.</dd></div>
-  <div><dt>Legal basis</dt><dd>Your consent (Art. 6(1)(a) GDPR). The app asks before the first request.</dd></div>
+  <div><dt>Legal basis</dt><dd>As far as I am the controller: your consent (Art. 6(1)(a) GDPR). The app asks before the first request.</dd></div>
+  <div><dt>Other people</dt><dd>If other people are visible in your photos, your consent doesn’t cover them. As far as I am the controller, I rely in that respect on the legitimate interest in providing you with the feature you asked for (Art. 6(1)(f) GDPR). Only send photos where you can justify this toward the people shown.</dd></div>
   <div><dt>Recipient</dt><dd>Anthropic. For customers in the European Economic Area, this is Anthropic Ireland, Limited, Dublin.</dd></div>
   <div><dt>Retention</dt><dd>According to Anthropic, inputs and outputs are generally deleted within 30 days. If Anthropic flags them as violating its usage policy, it can be up to two years, and up to seven years for the related scores. Legal obligations can also extend the period. <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">Information from Anthropic</a>.</dd></div>
   <div><dt>Training</dt><dd>Under its <a href="https://www.anthropic.com/legal/commercial-terms">commercial terms</a>, Anthropic may not train models on this content.</dd></div>
   <div><dt>Withdraw consent</dt><dd>In Picretary, open Settings, go to “Privacy” and turn off “Send photos to Claude”.</dd></div>
-</dl>
-
-<h3 id="buffer">Posting through Buffer</h3>
-<p>This feature is optional and uses your own Buffer account.</p>
-<dl class="rows">
-  <div><dt>What</dt><dd>Finished images without metadata, caption, hashtags, alt text, date and your chosen Instagram channel. Also your sign-in and, for technical reasons, your IP address. The app doesn’t send the location as a separate item.</dd></div>
-  <div><dt>When</dt><dd>When you send a post. The app then checks its status and whether your queue is paused until the post is published, you withdraw it or you sign out. It also checks the queue when you load your accounts or click “Check Again”.</dd></div>
-  <div><dt>Purpose</dt><dd>Buffer should publish the post to Instagram on the scheduled date. The checks show you where the post stands, warn you if Buffer isn’t publishing anything at the moment and prevent it from being posted twice.</dd></div>
-  <div><dt>Legal basis</dt><dd>For sending posts, your consent (Art. 6(1)(a) GDPR); the app asks first. For checks on status and queue while posts are still in Buffer after you withdraw consent, the legitimate interest in preventing double posting and warning you about posts that won’t appear (Art. 6(1)(f) GDPR).</dd></div>
-  <div><dt>Recipient</dt><dd>Buffer, Inc., San Francisco, USA. From there, the post goes to Instagram.</dd></div>
-  <div><dt>Sign-in</dt><dd>You sign in on Buffer’s page in your browser. Picretary doesn’t see your password. You return to the app through a page on this website, see <a href="#return">Returning from Buffer</a>.</dd></div>
-  <div><dt>Retention</dt><dd>Buffer determines the period. I did not find a fixed period in <a href="https://buffer.com/legal">Buffer’s legal documents</a>.</dd></div>
-  <div><dt>Withdraw consent</dt><dd>Open Settings, go to “Privacy” and turn off “Send posts to Buffer”. This stops new posts from being sent. Posts already sent are still published unless you withdraw them. When you sign out, the app deletes the sign-in from your Mac. To revoke access completely, use your Buffer account.</dd></div>
 </dl>
 
 <h3 id="claude-app">Access by the Claude app</h3>
@@ -114,7 +106,8 @@
   <div><dt>What</dt><dd>Text, dates, locations and status of your posts, including those already published. For each photo, the title, description, keywords, place, file name, capture time and a reduced-size image without metadata. No coordinates and no camera details.</dd></div>
   <div><dt>When</dt><dd>When you have allowed access and Claude accesses posts in the Claude app.</dd></div>
   <div><dt>Purpose</dt><dd>You should be able to work on your posts in a conversation with Claude.</dd></div>
-  <div><dt>Legal basis</dt><dd>Your consent, given by turning the feature on (Art. 6(1)(a) GDPR).</dd></div>
+  <div><dt>Legal basis</dt><dd>As far as I am the controller: your consent, given by turning the feature on (Art. 6(1)(a) GDPR).</dd></div>
+  <div><dt>Other people</dt><dd>If other people are visible in your photos, your consent doesn’t cover them. As far as I am the controller, I rely in that respect on the legitimate interest in providing you with the feature you asked for (Art. 6(1)(f) GDPR). Only send photos where you can justify this toward the people shown.</dd></div>
   <div><dt>Recipient</dt><dd>Picretary passes the data to the Claude app on your Mac. The Claude app sends it to Anthropic through your Claude account.</dd></div>
   <div><dt>Retention and training</dt><dd>The rules of your Claude account apply. According to <a href="https://www.anthropic.com/legal/privacy">Anthropic’s privacy policy</a>, Anthropic may use conversations from personal accounts for training unless you have opted out in your account settings.</dd></div>
   <div><dt>Withdraw consent</dt><dd>Open Settings, go to “Privacy” and turn off “Allow Claude App to Access Posts”. This takes effect at the next access. Delete what is already with Anthropic in your Claude account.</dd></div>
@@ -128,7 +121,7 @@
 <p>Picretary itself doesn’t send crash reports. If you have allowed macOS to share analytics with app developers, Apple can provide me with reports on crashes and usage of the app. I then use them only to fix problems. The legal basis is your consent given to Apple (Art. 6(1)(a) GDPR). You can withdraw it in System Settings, see <a href="https://support.apple.com/guide/mac-help/share-analytics-information-mac-apple-mh27990/mac">Apple’s instructions</a>.</p>
 
 <h3>Do you have to provide data?</h3>
-<p>No. Nothing is required by law or by contract. Without access to photos, an API key or a Buffer account, only the features that depend on them are missing. There is no automated decision-making with legal effect and no profiling under Art. 22 GDPR.</p>
+<p>No. Nothing is required by law or by contract. Without access to photos or an API key, only the features that depend on them are missing. There is no automated decision-making with legal effect and no profiling under Art. 22 GDPR.</p>
 
 <h2 id="website">3. This website</h2>
 <h3>Visiting the pages</h3>
@@ -141,9 +134,9 @@
   <div><dt>Retention</dt><dd>GitHub determines the period. It does not state a fixed period for these logs.</dd></div>
 </dl>
 
-<h3 id="return">Returning from Buffer</h3>
-<p>When you sign in to Buffer from the app, Buffer then sends you to the page <a href="../../buffer/">/picretary/buffer/</a>. It passes a one-time code, a check value or an error message to Picretary on your Mac. It uses a short piece of JavaScript that stores nothing.</p>
-<p>Because the code and check value are part of the address, GitHub can see them together with your IP address. The code alone doesn’t give anyone access to your Buffer account, because the second part of the key stays in the app. The purpose is your sign-in to Buffer, and the legal basis is your consent (Art. 6(1)(a) GDPR).</p>
+<h3 id="return">Page for signing in to Buffer</h3>
+<p>The page <a href="../../buffer/">/picretary/buffer/</a> belongs to a version of Picretary with a Buffer connection that is not offered on the App Store. Anyone who signs in to Buffer from that version is then sent to this page by Buffer. It passes a one-time code, a check value or an error message to Picretary on the Mac. It uses a short piece of JavaScript that stores nothing.</p>
+<p>Because the code and check value are part of the address, GitHub can see them together with the IP address. The code alone doesn’t give anyone access to the Buffer account, because the second part of the key stays in the app. The purpose is the sign-in to Buffer. The legal basis is that the sign-in was started by the user and the page is needed for it (Art. 6(1)(b) GDPR), otherwise my legitimate interest in a secure sign-in path (point (f)).</p>
 
 <h2 id="email">4. Email contact</h2>
 <p>If you write to me, I process your address, your name if you give it, and the content of your message.</p>
@@ -157,23 +150,21 @@
 <h2 id="transfers">5. Transfers to the USA and protection by the providers</h2>
 <p>With all of the providers named here, data may reach the USA. According to their own statements, they rely on these safeguards:</p>
 <dl class="rows">
-  <div><dt>Anthropic</dt><dd>Standard contractual clauses of the European Commission (Art. 46 GDPR) and, where available, adequacy decisions. <a href="https://www.anthropic.com/legal/privacy">Privacy policy</a></dd></div>
-  <div><dt>Buffer</dt><dd>EU-U.S. Data Privacy Framework (Art. 45 GDPR) and standard contractual clauses. <a href="https://buffer.com/legal">Legal documents</a></dd></div>
+  <div><dt>Anthropic</dt><dd>Standard contractual clauses of the European Commission (Art. 46 GDPR) and, where available, adequacy decisions. <a href="https://www.anthropic.com/legal/privacy">Privacy policy</a>; for the API, the <a href="https://www.anthropic.com/legal/commercial-terms">commercial terms</a> including the data processing addendum</dd></div>
   <div><dt>Apple</dt><dd>Standard contractual clauses. You can get a copy through <a href="https://www.apple.com/privacy/contact/">Apple’s privacy contact</a>.</dd></div>
   <div><dt>GitHub</dt><dd>EU-U.S. Data Privacy Framework and standard contractual clauses. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Privacy statement</a></dd></div>
 </dl>
-<p>With these commitments, the providers undertake to protect the data in a way that is meant to be equal to this policy. For your own account with Anthropic or Buffer, the terms you accepted there also apply.</p>
+<p>With these commitments, the providers undertake to protect the data in a way that is meant to be equal to this policy. For your own account with Anthropic, the terms you accepted there also apply.</p>
 
 <h2 id="delete">6. Retention and deletion</h2>
 <p>You delete what is on your Mac yourself. Do this before you remove the app, because the data folder and keychain entries may otherwise remain.</p>
 <ol>
 <li>Delete your posts in Picretary, then empty the Trash.</li>
 <li>Remove the API key in Settings under “Suggestions”.</li>
-<li>Withdraw scheduled posts from Buffer and sign out under “Buffer”. Then revoke Picretary’s access in your Buffer account.</li>
 <li>Delete finished images in the folder you chose for them.</li>
 </ol>
 <p>Delete stored place names in Settings, under “Privacy”, at “Saved Place Names”.</p>
-<p>Delete data held by Anthropic, Buffer or Instagram in your account there, or ask the provider to delete it. I can’t access it, but I’m happy to help. For emails you sent me, a short message to <a href="mailto:appsvonfranco@icloud.com">appsvonfranco@icloud.com</a> is enough.</p>
+<p>Delete data held by Anthropic or Instagram in your account there, or ask the provider to delete it. I can’t access it, but I’m happy to help. For emails you sent me, a short message to <a href="mailto:appsvonfranco@icloud.com">appsvonfranco@icloud.com</a> is enough.</p>
 
 <h2 id="rights">7. Your rights</h2>
 <p>Under the GDPR, you have the right to:</p>
