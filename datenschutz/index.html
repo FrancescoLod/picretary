@@ -29,7 +29,7 @@
   <main id="inhalt" tabindex="-1">
 <div class="page"><div class="wide">
 <h1>Datenschutzerklärung</h1>
-<p>Sie gilt für die Mac-App Picretary, für diese Website und für E-Mails an mich. Stand: <time datetime="2026-12-29">29. Dezember 2026</time>. Die App ist noch in Entwicklung.</p>
+<p>Sie gilt für die Mac-App Picretary, für diese Website und für E-Mails an mich. Stand: <time datetime="2026-12-31">31. Dezember 2026</time>. Die App ist noch in Entwicklung.</p>
 <section class="brief" aria-labelledby="kurz">
 <h2 id="kurz">Kurz gesagt</h2>
 <ul>
@@ -64,7 +64,7 @@
   <div><dt>Fertige Bilder</dt><dd>Zugeschnittene Bilder ohne Metadaten. Sie liegen bis zum nächsten Start im Zwischenspeicher der App oder dauerhaft in einem Ordner, den du selbst gewählt hast.</dd></div>
   <div><dt>Ortsnamen</dt><dd>Gefundene Ortsnamen mit Koordinaten, die auf etwa 100 Meter gerundet sind. Sie bleiben im Zwischenspeicher der App, auch wenn du den Beitrag löschst. Du löschst sie in den Einstellungen im Bereich „Datenschutz“.</dd></div>
   <div><dt>Eingangsordner</dt><dd>Nur wenn du einen wählst: Bilder daraus werden in einen Beitrag übernommen und in den Unterordner „Übernommen“ verschoben.</dd></div>
-  <div><dt>Einstellungen</dt><dd>Zum Beispiel Schreibstil, Posttage und gewählte Ordner, dazu Titel und Termin für Erinnerungen. Mitteilungen kannst du in den Systemeinstellungen ausschalten.</dd></div>
+  <div><dt>Einstellungen</dt><dd>Zum Beispiel Schreibstil, Posttage, blockierte Tage und gewählte Ordner, dazu Titel und Termin für Erinnerungen. Mitteilungen kannst du in den Systemeinstellungen ausschalten.</dd></div>
   <div><dt>Zugangsdaten</dt><dd>Dein API-Schlüssel für Claude liegt im Schlüsselbund von macOS.</dd></div>
 </dl>
 
@@ -86,12 +86,14 @@
   <div><dt>Widerrufen</dt><dd>Unter „Einstellungen“, Bereich „Datenschutz“, den Schalter „Ortsnamen bei Apple abfragen“ ausschalten. Schon gefundene Ortsnamen bleiben auf deinem Mac, bis du sie dort unter „Gemerkte Ortsnamen“ löschst.</dd></div>
 </dl>
 
-<h3 id="claude">Textvorschläge von Claude</h3>
-<p>Diese Funktion ist freiwillig. Sie läuft über deinen eigenen API-Schlüssel und damit über dein Konto bei Anthropic.</p>
+<h3 id="claude">Textvorschläge und Feedback von Claude</h3>
+<p>Beide Funktionen sind freiwillig. Sie laufen über deinen eigenen API-Schlüssel und damit über dein Konto bei Anthropic.</p>
 <dl class="rows">
-  <div><dt>Was</dt><dd>Das zugeschnittene, verkleinerte Foto ohne Metadaten, Titel und Standort aus dem Beitrag, dein Schreibstil, bis zu sechs deiner anderen Bildtexte, eine Rückfrage von Claude und deine Antwort darauf. Dazu dein API-Schlüssel zur Anmeldung und technisch bedingt deine IP-Adresse. Koordinaten werden nicht gesendet.</dd></div>
-  <div><dt>Wann</dt><dd>Wenn du einen Vorschlag anforderst. Sind Schlüssel und Zustimmung schon vorhanden, sendet die App bereits beim Öffnen des Vorschlagsfensters.</dd></div>
-  <div><dt>Zweck</dt><dd>Claude soll Bildtext, Hashtags und Alternativtext vorschlagen.</dd></div>
+  <div><dt>Was bei Textvorschlägen</dt><dd>Das zugeschnittene, verkleinerte Foto ohne Metadaten, Titel und Standort aus dem Beitrag, dein Schreibstil, bis zu sechs deiner anderen Bildtexte, dein Wunsch an Claude, eine Rückfrage von Claude und deine Antwort darauf. Überarbeitet Claude einen Vorschlag, gehen auch dessen bisherige Texte samt deinen Änderungen mit.</dd></div>
+  <div><dt>Was beim Feedback zum Foto</dt><dd>Das ganze Foto, verkleinert und ohne Metadaten, also auch der Teil außerhalb deines Zuschnitts. Dazu Lage, Mindestgröße und Seitenverhältnis des Ausschnitts. Titel, Standort und Texte aus dem Beitrag werden dabei nicht gesendet.</dd></div>
+  <div><dt>Was in beiden Fällen</dt><dd>Dein API-Schlüssel zur Anmeldung und technisch bedingt deine IP-Adresse. Koordinaten werden nicht gesendet.</dd></div>
+  <div><dt>Wann</dt><dd>Textvorschläge: wenn du im Vorschlagsfenster einen Vorschlag oder eine Überarbeitung anforderst. Das Öffnen des Fensters allein sendet nichts. Feedback: sobald du auf „Feedback“ klickst, und bei jedem neuen Feedback, das du anforderst.</dd></div>
+  <div><dt>Zweck</dt><dd>Claude soll Bildtext, Hashtags und Alternativtext vorschlagen oder dir Hinweise zum Foto und einen Ausschnitt nennen.</dd></div>
   <div><dt>Rechtsgrundlage</dt><dd>Soweit ich verantwortlich bin: deine Einwilligung (Art. 6 Abs. 1 Buchstabe a DSGVO). Die App fragt vor der ersten Anfrage.</dd></div>
   <div><dt>Andere Personen</dt><dd>Sind auf deinen Fotos andere Menschen zu sehen, gilt deine Einwilligung nicht für sie. Soweit ich verantwortlich bin, stütze ich mich insoweit auf das berechtigte Interesse, dir die gewünschte Funktion bereitzustellen (Art. 6 Abs. 1 Buchstabe f DSGVO). Sende nur Fotos, bei denen du das den Abgebildeten gegenüber verantworten kannst.</dd></div>
   <div><dt>Empfänger</dt><dd>Anthropic. Für Kunden im Europäischen Wirtschaftsraum ist das Anthropic Ireland, Limited, Dublin.</dd></div>
@@ -103,7 +105,7 @@
 <h3 id="claude-app">Zugriff durch die Claude-App</h3>
 <p>Diese Funktion ist ausgeschaltet, bis du sie einschaltest. Claude kann dann in der Claude-App auf deinem Mac Beiträge ansehen, anlegen, ändern, ordnen und löschen. Fotos hinzufügen und posten kann Claude nicht.</p>
 <dl class="rows">
-  <div><dt>Was</dt><dd>Texte, Termine, Standorte und Status deiner Beiträge, auch der schon geposteten. Je Foto Titel, Beschreibung, Stichwörter, Ort, Dateiname, Aufnahmezeit und ein verkleinertes Bild ohne Metadaten. Keine Koordinaten und keine Angaben zur Kamera.</dd></div>
+  <div><dt>Was</dt><dd>Texte, Termine, Standorte und Status deiner Beiträge, auch der schon geposteten. Je Foto Titel, Beschreibung, Stichwörter, Ort, Dateiname, Aufnahmezeit und ein verkleinertes Bild ohne Metadaten. Keine Koordinaten. Die Kamera nur, wenn sie in deinen Texten oder Hashtags steht.</dd></div>
   <div><dt>Wann</dt><dd>Wenn du den Zugriff erlaubt hast und Claude in der Claude-App auf Beiträge zugreift.</dd></div>
   <div><dt>Zweck</dt><dd>Du sollst deine Beiträge im Gespräch mit Claude bearbeiten können.</dd></div>
   <div><dt>Rechtsgrundlage</dt><dd>Soweit ich verantwortlich bin: deine Einwilligung durch das Einschalten (Art. 6 Abs. 1 Buchstabe a DSGVO).</dd></div>

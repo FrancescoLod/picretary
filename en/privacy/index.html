@@ -29,7 +29,7 @@
   <main id="inhalt" tabindex="-1">
 <div class="page"><div class="wide">
 <h1>Privacy Policy</h1>
-<p>It covers the Mac app Picretary, this website and emails you send me. Last updated: <time datetime="2026-12-29">December 29, 2026</time>. The app is still in development.</p>
+<p>It covers the Mac app Picretary, this website and emails you send me. Last updated: <time datetime="2026-12-31">December 31, 2026</time>. The app is still in development.</p>
 <section class="brief" aria-labelledby="short">
 <h2 id="short">In short</h2>
 <ul>
@@ -64,7 +64,7 @@
   <div><dt>Finished images</dt><dd>Cropped images without metadata. They stay in the app’s cache until the next launch, or permanently in a folder you chose yourself.</dd></div>
   <div><dt>Place names</dt><dd>Place names that were found, with coordinates rounded to about 100 meters. They stay in the app’s cache even if you delete the post. You can delete them in Settings under “Privacy”.</dd></div>
   <div><dt>Import folder</dt><dd>Only if you choose one: images from it are added to a post and moved to the subfolder “Imported”.</dd></div>
-  <div><dt>Settings</dt><dd>For example writing style, posting days and chosen folders, plus title and date for reminders. You can turn off notifications in System Settings.</dd></div>
+  <div><dt>Settings</dt><dd>For example writing style, posting days, blocked days and chosen folders, plus title and date for reminders. You can turn off notifications in System Settings.</dd></div>
   <div><dt>Credentials</dt><dd>Your API key for Claude is stored in the macOS keychain.</dd></div>
 </dl>
 
@@ -86,12 +86,14 @@
   <div><dt>Withdraw consent</dt><dd>In Settings, under “Privacy”, turn off “Get place names from Apple”. Place names that were already found stay on your Mac until you delete them there under “Saved Place Names”.</dd></div>
 </dl>
 
-<h3 id="claude">Text suggestions from Claude</h3>
-<p>This feature is optional. It uses your own API key and therefore your own Anthropic account.</p>
+<h3 id="claude">Text suggestions and feedback from Claude</h3>
+<p>Both features are optional. They use your own API key and therefore your own Anthropic account.</p>
 <dl class="rows">
-  <div><dt>What</dt><dd>The cropped, reduced-size photo without metadata, title and location from the post, your writing style, up to six of your other captions, a follow-up question from Claude and your answer to it. Also your API key to sign in and, for technical reasons, your IP address. Coordinates are not sent.</dd></div>
-  <div><dt>When</dt><dd>When you ask for a suggestion. If the key and your consent are already in place, the app sends the data as soon as you open the suggestion window.</dd></div>
-  <div><dt>Purpose</dt><dd>Claude should suggest a caption, hashtags and alt text.</dd></div>
+  <div><dt>What, for text suggestions</dt><dd>The cropped, reduced-size photo without metadata, title and location from the post, your writing style, up to six of your other captions, your request to Claude, a follow-up question from Claude and your answer to it. When Claude revises a suggestion, its previous texts are sent as well, including your changes.</dd></div>
+  <div><dt>What, for photo feedback</dt><dd>The whole photo, reduced in size and without metadata, including the part outside your crop. Also the position, minimum size and aspect ratio of the crop. The title, location and texts from the post are not sent.</dd></div>
+  <div><dt>What, in both cases</dt><dd>Your API key to sign in and, for technical reasons, your IP address. Coordinates are not sent.</dd></div>
+  <div><dt>When</dt><dd>Text suggestions: when you ask for a suggestion or a revision in the suggestion window. Opening the window alone sends nothing. Feedback: as soon as you click “Feedback”, and each time you ask for new feedback.</dd></div>
+  <div><dt>Purpose</dt><dd>Claude should suggest a caption, hashtags and alt text, or give you hints about the photo and suggest a crop.</dd></div>
   <div><dt>Legal basis</dt><dd>As far as I am the controller: your consent (Art. 6(1)(a) GDPR). The app asks before the first request.</dd></div>
   <div><dt>Other people</dt><dd>If other people are visible in your photos, your consent doesn’t cover them. As far as I am the controller, I rely in that respect on the legitimate interest in providing you with the feature you asked for (Art. 6(1)(f) GDPR). Only send photos where you can justify this toward the people shown.</dd></div>
   <div><dt>Recipient</dt><dd>Anthropic. For customers in the European Economic Area, this is Anthropic Ireland, Limited, Dublin.</dd></div>
@@ -103,7 +105,7 @@
 <h3 id="claude-app">Access by the Claude app</h3>
 <p>This feature is off until you turn it on. Claude can then view, create, change, sort and delete posts in the Claude app on your Mac. Claude can’t add photos and can’t post.</p>
 <dl class="rows">
-  <div><dt>What</dt><dd>Text, dates, locations and status of your posts, including those already published. For each photo, the title, description, keywords, place, file name, capture time and a reduced-size image without metadata. No coordinates and no camera details.</dd></div>
+  <div><dt>What</dt><dd>Text, dates, locations and status of your posts, including those already published. For each photo, the title, description, keywords, place, file name, capture time and a reduced-size image without metadata. No coordinates. The camera only if it appears in your texts or hashtags.</dd></div>
   <div><dt>When</dt><dd>When you have allowed access and Claude accesses posts in the Claude app.</dd></div>
   <div><dt>Purpose</dt><dd>You should be able to work on your posts in a conversation with Claude.</dd></div>
   <div><dt>Legal basis</dt><dd>As far as I am the controller: your consent, given by turning the feature on (Art. 6(1)(a) GDPR).</dd></div>
